@@ -1,5 +1,13 @@
 # @assistant-ui/react-ink-markdown
 
+## 0.0.62
+
+### Patch Changes
+
+- Updated dependencies [[`639dbfa`](https://github.com/assistant-ui/assistant-ui/commit/639dbfa2c205cae8f54193c6e3fd9e55b27a9544), [`994b48f`](https://github.com/assistant-ui/assistant-ui/commit/994b48fabfc218248d9bd6659eb87ce1d6e5c470)]:
+  - @assistant-ui/core@0.3.48
+  - @assistant-ui/react-ink@0.0.61
+
 ## 0.0.61
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # @assistant-ui/core
 
+## 0.3.48
+
+### Patch Changes
+
+- [#11647](https://github.com/assistant-ui/assistant-ui/pull/11647) [`639dbfa`](https://github.com/assistant-ui/assistant-ui/commit/639dbfa2c205cae8f54193c6e3fd9e55b27a9544) - Release initial render state in `ComposerClient`'s `queueItem` accessor across subsequent renders so prior queued-message snapshots are not kept in memory while the composer is mounted. ([@clean99](https://github.com/clean99))
+- Updated dependencies [[`3ca87b4`](https://github.com/assistant-ui/assistant-ui/commit/3ca87b4bacc90d45f69a1a1550aced7999d0ae9e), [`1f0e77c`](https://github.com/assistant-ui/assistant-ui/commit/1f0e77cee28dec0a8427fa05724a76b249c05e44)]:
+  - assistant-cloud@0.3.5
+
 ## 0.3.47
 
 ### Patch Changes

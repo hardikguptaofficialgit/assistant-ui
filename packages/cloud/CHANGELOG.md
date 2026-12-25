@@ -1,5 +1,13 @@
 # assistant-cloud
 
+## 0.3.5
+
+### Patch Changes
+
+- [#11599](https://github.com/assistant-ui/assistant-ui/pull/11599) [`3ca87b4`](https://github.com/assistant-ui/assistant-ui/commit/3ca87b4bacc90d45f69a1a1550aced7999d0ae9e) - omit invalid token counts from runs, steps and stored sampling calls. use valid legacy or step counts when the reported totals are incomplete. clamp negative tool and step timestamps, sampling durations and total step counts to zero and omit nonfinite values. ([@jimmyallinai](https://github.com/jimmyallinai))
+
+- [#11602](https://github.com/assistant-ui/assistant-ui/pull/11602) [`1f0e77c`](https://github.com/assistant-ui/assistant-ui/commit/1f0e77cee28dec0a8427fa05724a76b249c05e44) - fix: omit non-finite, negative or over-maximum sampling usage counts and fall back to legacy count names instead of recording values the runs endpoint rejects. ([@jimmyallinai](https://github.com/jimmyallinai))
+
 ## 0.3.4
 
 ### Patch Changes

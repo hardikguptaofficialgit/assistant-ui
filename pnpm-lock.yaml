@@ -4876,7 +4876,7 @@ importers:
         specifier: ^2.15.0
         version: 2.15.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7)
       '@assistant-ui/core':
-        specifier: ^0.3.47
+        specifier: ^0.3.48
         version: link:../core
       assistant-stream:
         specifier: ^0.3.65
@@ -5158,7 +5158,7 @@ importers:
   packages/core:
     dependencies:
       assistant-cloud:
-        specifier: ^0.3.4
+        specifier: ^0.3.5
         version: link:../cloud
       assistant-stream:
         specifier: ^0.3.65
@@ -6121,7 +6121,7 @@ importers:
   packages/react-ink:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.47
+        specifier: ^0.3.48
         version: link:../core
       '@assistant-ui/store':
         specifier: ^0.3.26
@@ -6179,7 +6179,7 @@ importers:
   packages/react-ink-markdown:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.47
+        specifier: ^0.3.48
         version: link:../core
       '@assistant-ui/tap':
         specifier: workspace:^
@@ -7572,7 +7572,7 @@ importers:
   packages/vue:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.45
+        specifier: ^0.3.48
         version: link:../core
       '@assistant-ui/store':
         specifier: ^0.3.26

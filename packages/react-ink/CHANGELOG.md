@@ -1,5 +1,14 @@
 # @assistant-ui/react-ink
 
+## 0.0.61
+
+### Patch Changes
+
+- [#11663](https://github.com/assistant-ui/assistant-ui/pull/11663) [`994b48f`](https://github.com/assistant-ui/assistant-ui/commit/994b48fabfc218248d9bd6659eb87ce1d6e5c470) - route Enter and Space to the newly focused Pressable without submitting or editing the previous input. render actions without requesting raw mode on piped stdin. ([@gentil93](https://github.com/gentil93))
+- Updated dependencies [[`3ca87b4`](https://github.com/assistant-ui/assistant-ui/commit/3ca87b4bacc90d45f69a1a1550aced7999d0ae9e), [`1f0e77c`](https://github.com/assistant-ui/assistant-ui/commit/1f0e77cee28dec0a8427fa05724a76b249c05e44), [`639dbfa`](https://github.com/assistant-ui/assistant-ui/commit/639dbfa2c205cae8f54193c6e3fd9e55b27a9544)]:
+  - assistant-cloud@0.3.5
+  - @assistant-ui/core@0.3.48
+
 ## 0.0.60
 
 ### Patch Changes
